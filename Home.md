@@ -1,6 +1,6 @@
 # Welcome to the Compiler wiki!
 
-This compiler is a result of course CSE340 project. It is completely error free and robust! Let's start checking it now!
+This compiler is a result of course CSE340 project. It is completely error free and robust! Let's start checking it now! This is the compiler for Java like language and does not detect some of the Java constructs like "for". But, it almost covers all the constructs. In the parser requirement specification you can check out the supported constructs.
 
 GUI of this compiler is divided into 4 sections-
 ## 1.Lexer
@@ -17,4 +17,4 @@ Requirement and specifications can be found [here.](https://github.com/rajeshsur
 Snapshot of Code Generator-![Code Generator](https://github.com/rajeshsurana/Compiler/blob/master/Images/CodeGenerator.jpg)
 
 ***
-Note:All problem statements are provided by the course instructor.
+Note:All problem statements are provided by the course instructor (Prof. Gonzalez-Sanchez, Javier).
